@@ -24,6 +24,9 @@ ddm.<name_of_module>
    :show-inheritance:
 ```
 
+## Sphinx configuration
+Sphinx is configuration can be found in the file `docs/conf.py`. Here, you can add additional features through [extensions](https://www.sphinx-doc.org/en/master/usage/extensions/index.html) or change the theme. Note, you might need to install the extensions or themes with pip. If so, please add them as dependencies in `setup.cfg` under the development dependencies.
+
 ## Building the documentation locally
 If you want to view the documentation locally on your own system, please install the ddm package with the development dependencies with
 
