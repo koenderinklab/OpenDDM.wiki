@@ -8,7 +8,7 @@ We use Sphinx to generate the documentation for the project. For a general intro
 
 ### Updating the documentation
 
-All documentation that sphinx needs to parse, should stored in the `/docs` folder. The documentation itself can be of `.rst` or '.md' format. All files to be included in the documentation need to be listed in the file `index.rst`. This file also generates the table of contents. Simple add a new .rst or .md file in the `sphinx` folder (or any subfolder) and add a link to it in `index.rst`.
+All documentation that sphinx needs to parse, should stored in the `/docs` folder. The documentation itself can be of `.rst` or `.md` format. All files to be included in the documentation need to be listed in the file `index.rst`. This file also generates the table of contents. Simple add a new `.rst` or `.md` file in the `sphinx` folder (or any subfolder) and add a link to it in `index.rst`.
 
 The API references are generated with [sphinx-apidoc](https://www.sphinx-doc.org/en/master/man/sphinx-apidoc.html). This project follows the [Numpy style](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html#example-numpy) for writing docstrings. 
 
