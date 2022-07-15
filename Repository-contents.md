@@ -41,6 +41,6 @@ The open science community has developed a set of community standards. Among the
 - **CONTRIBUTION.md** describing the preferred way of developers to contribute to the project together with a description for releasing new versions
 - **CODE_OF_CONDUCT.md**
 
-GitHub also tracks the presence of these files. For this repository, you can look at https://github.com/koenderinklab/ddmPilotCode/community for more info.
+GitHub also tracks the presence of these files (in the master branch). For this repository, you can look at https://github.com/koenderinklab/ddmPilotCode/community for more info.
 
 
