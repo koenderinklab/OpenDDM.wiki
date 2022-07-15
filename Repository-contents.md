@@ -17,6 +17,22 @@ For more information:
 
 ### Uploading the package to [PyPI](https://pypi.org/)
 
+
+### .bumpversion.cfg
+Configuration file for the tool [`bump2version`](https://pypi.org/project/bump2version/). This tool is used to update all mentions of the version number when creating a new release. The version number follows [semantic versioning](https://semver.org/).
+
+Given a version number MAJOR.MINOR.PATCH, increment the:
+
+MAJOR version when you make incompatible API changes,
+MINOR version when you add functionality in a backwards compatible manner, and
+PATCH version when you make backwards compatible bug fixes.
+
+To release a new functionality, you can update the version number with
+
+```bash
+bump2version minor
+```
+
 ### Community documentation
 The open science community has developed a set of community standards. Among these are the following files
 - **CHANGELOG.md** describing the changes between releases
