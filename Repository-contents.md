@@ -1,5 +1,3 @@
-## Repository contents
-
 ### CITATION.cff
 This file is used to make the GitHub repository citeable and contains information on the authors, title, version.
 
