@@ -11,6 +11,7 @@ In order to create a Python package that is installable through pip, we require 
 - **__init__.py** in the package folder
 - **setup.cfg** contains the package metadata, dependencies, and installation options
 - **pyproject.toml** defines what build tools are needed to build the package.
+- **MANIFEST** to list all additional files to need to be added to the package (Readme, license)
 
 For more information:
 - https://godatadriven.com/blog/a-practical-guide-to-setuptools-and-pyproject-toml/
