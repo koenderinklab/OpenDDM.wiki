@@ -17,9 +17,9 @@ In order to create a Python package that is installable through pip, we require 
 For more information:
 - https://godatadriven.com/blog/a-practical-guide-to-setuptools-and-pyproject-toml/
 
-## Uploading the package to [PyPI](https://pypi.org/)
+### Uploading the package to [PyPI](https://pypi.org/)
 
-## Community documentation
+### Community documentation
 The open science community has developed a set of community standards. Among these are the following files
 - **CHANGELOG.md** describing the changes between releases
 - **README.md** with essential information about the project and how to get started
